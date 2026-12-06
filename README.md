@@ -43,6 +43,7 @@ For more information about the above compiled landscape for 2025, please refer t
 - [Apache Ignite](https://github.com/apache/ignite) - A distributed, ACID-compliant in-memory DBMS 
 - [ReadySet](https://github.com/readysettech/readyset) - A MySQL and Postgres wire-compatible caching layer
 - [VoltDB](https://github.com/voltdb/) - A distributed, horizontally-scalable, ACID-compliant database 
+- [SpecStream Data Catalog](https://specstream.ai/data) : 13.8M+ structured CSV datasets covering global companies, patent innovators, US nonprofits, and research institutions with source URLs.
 
 ### Document Store
 - [MongoDB](https://github.com/mongodb/mongo) - A cross-platform, document-oriented NoSQL database
